@@ -1,0 +1,20 @@
+# Dataset
+PetImages/
+
+# Models
+*.h5
+*.keras
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# VS Code
+.vscode/
+
+# Docker
+*.log
